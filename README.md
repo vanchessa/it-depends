@@ -16,7 +16,8 @@ JS packages use **pnpm workspaces** (`apps/api`, `apps/share`). iOS is outside t
 
 ## Prerequisites
 
-- Node.js 20+ and [pnpm](https://pnpm.io) 10+
+- Node.js **20** (see [`.nvmrc`](.nvmrc); `nvm use` or equivalent)
+- [pnpm](https://pnpm.io) **10+** (repo pins `packageManager` in root `package.json`)
 - For iOS: macOS + Xcode 16+ (not available on Linux)
 
 ```bash
@@ -29,16 +30,30 @@ pnpm install
 
 ```bash
 pnpm dev:api
-# → http://localhost:3000
+# → http://localhost:3000  (PORT default 3000; binds 0.0.0.0)
 # GET /        → { "message": "It Depends API" }
 # GET /health  → { "status": "ok" }
+```
+
+Build / production-style start:
+
+```bash
+pnpm build:api
+pnpm start:api
 ```
 
 ### Share (Next.js)
 
 ```bash
 pnpm dev:share
-# → http://localhost:3001 (or $PORT)
+# → http://localhost:3001  (or $PORT; binds 0.0.0.0)
+```
+
+Build / production-style start:
+
+```bash
+pnpm build:share
+pnpm start:share
 ```
 
 ### iOS
