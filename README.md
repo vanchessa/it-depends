@@ -10,7 +10,8 @@ Scaffold only: layout, hello/health endpoints, no product features yet.
 | --- | --- | --- |
 | `apps/ios` | Swift + SwiftUI | iOS client — open `apps/ios/ItDepends.xcodeproj` (display name It Depends, Bundle ID `com.itdepends.app`, iOS 17+) |
 | `apps/api` | NestJS + TypeScript | Backend API (Render-ready: `0.0.0.0:$PORT`) |
-| `apps/share` | Next.js | Public share pages (Render-ready: `0.0.0.0:$PORT`) |
+| `apps/share` | Next.js | Public share pages (Render) |
+| `apps/admin` | Next.js | Content admin UI (Vercel) |
 
 JS packages use **pnpm workspaces** (`apps/api`, `apps/share`). iOS is outside the Node workspace.
 
@@ -56,17 +57,26 @@ pnpm build:share
 pnpm start:share
 ```
 
+### Admin (Next.js → Vercel)
+
+```bash
+pnpm dev:admin
+# → http://localhost:3002
+```
+
+See [`apps/admin/README.md`](apps/admin/README.md).
+
 ### iOS
 
 See [`apps/ios/README.md`](apps/ios/README.md). Sources live under `apps/ios/ItDepends/`; create or open an Xcode project on a Mac.
 
 ## Deploy notes (Render)
 
-- Blueprint: root [`render.yaml`](render.yaml) — Project **It Depends** with **Dev** (active) + **Prod** (keep suspended). One Nest API; Next share includes `/admin`.
+- Blueprint: root [`render.yaml`](render.yaml) — Project **It Depends** with **Dev** (active) + **Prod** (keep suspended). One Nest API; share on Render; **admin on Vercel** (`apps/admin`).
 - Bind HTTP to **`0.0.0.0`** and honor **`$PORT`** (already set in Nest `main.ts` and Next `start` / `dev` scripts).
 - Health: `GET /health` on API.
 - Filesystem is ephemeral — durable data in Supabase (`supabase/migrations`).
-- Do not commit secrets; use Render Dashboard for `DATABASE_URL` / service role / anon keys (see `.env.example` under `apps/api` and `apps/share`).
+- Do not commit secrets; use Render / Vercel / Supabase dashboards (see `.env.example` under `apps/api`, `apps/share`, `apps/admin`).
 
 ## Secrets
 

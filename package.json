@@ -5,11 +5,14 @@
   "scripts": {
     "dev:api": "pnpm --filter api start:dev",
     "dev:share": "pnpm --filter share dev",
+    "dev:admin": "pnpm --filter admin dev",
     "build": "pnpm -r --filter \"./apps/*\" run build",
     "build:api": "pnpm --filter api build",
     "build:share": "pnpm --filter share build",
+    "build:admin": "pnpm --filter admin build",
     "start:api": "pnpm --filter api start:prod",
     "start:share": "pnpm --filter share start",
+    "start:admin": "pnpm --filter admin start",
     "lint": "pnpm -r --filter \"./apps/*\" run lint",
     "test:api": "pnpm --filter api test"
   },
