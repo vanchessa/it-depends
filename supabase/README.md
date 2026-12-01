@@ -1,6 +1,6 @@
 # Supabase (It Depends)
 
-Staging project: **it-depends-staging** (`eu-central-1`).
+Dev project: **It Depends Dev** (`plhndfsccayusbrlbhvu`, `eu-central-1`). Prod — пізніше (окремий проєкт після Pro / вільного слота).
 
 ## Migrations
 
