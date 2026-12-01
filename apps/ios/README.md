@@ -1,17 +1,28 @@
 # It Depends iOS
 
-Swift + SwiftUI client for **It Depends / Дилеми BA**.
+Swift + SwiftUI client for **It Depends** (product line: Дилеми BA).
 
-## Status
+## Identity
 
-This folder is a **source skeleton**. A full `.xcodeproj` / `.xcworkspace` was not generated here (Linux CI / cloud agents cannot run Xcode).
+| Setting | Value |
+| --- | --- |
+| Display name | `It Depends` |
+| Bundle ID | `com.itdepends.app` |
+| Min iOS | **17.0** |
+| Product / target | `ItDepends` |
+| Apple account | Ivan Zhadan (Individual) — enrollment processing as of 2026-12-01 |
 
-On a Mac with Xcode 16+:
+Later (not now): Sign in with Apple, Push Notifications.
 
-1. Open Xcode → File → New → Project → App (SwiftUI, Swift).
-2. Product name: `ItDepends`, organization as you prefer, bundle id e.g. `com.itdepends.app`.
-3. Replace the generated `App` / `ContentView` with the sources under `ItDepends/`.
-4. Or use [XcodeGen](https://github.com/yonaskolb/XcodeGen) with a future `project.yml` if the team adds one.
+## Open in Xcode
+
+```bash
+open apps/ios/ItDepends.xcodeproj
+```
+
+Select an iOS 17+ Simulator → Run (⌘R).
+
+Until the personal Developer Program is active, leave **Team** empty for Simulator builds. After activation, set your Team ID in Signing & Capabilities.
 
 ## Sources
 
@@ -19,7 +30,4 @@ On a Mac with Xcode 16+:
 | --- | --- |
 | `ItDepends/ItDependsApp.swift` | `@main` app entry |
 | `ItDepends/ContentView.swift` | Placeholder home screen |
-
-## Local (macOS)
-
-Open the project in Xcode, select an iOS Simulator, Run (⌘R).
+| `ItDepends/Assets.xcassets` | App icon / accent placeholders |

@@ -6,7 +6,10 @@ export class AppService {
     return { message: 'It Depends API' };
   }
 
-  getHealth(): { status: string } {
-    return { status: 'ok' };
+  getHealth(): { status: string; databaseConfigured: boolean } {
+    return {
+      status: 'ok',
+      databaseConfigured: Boolean(process.env.DATABASE_URL),
+    };
   }
 }

@@ -1,16 +1,25 @@
-# It Depends Share
+# It Depends — share + admin (Next.js)
 
-Next.js app for public share pages (dilemmas, topics). Scaffold only.
+Public share pages and a staging admin stub in one Next app.
+
+## Routes
+
+| Path | Role |
+| --- | --- |
+| `/` | Landing scaffold |
+| `/d/[slug]` | Public dilemma share (stub) |
+| `/admin` | Admin shell (stub) |
 
 ## Local
 
 ```bash
-# from repo root
-pnpm --filter share dev
+pnpm install   # from repo root
+pnpm dev:share
+# → http://localhost:3001
 ```
 
-Default: `http://localhost:3001` (uses `$PORT` when set).
+Copy `.env.example` → `.env.local` for API / Supabase placeholders.
 
-## Render
+## Deploy
 
-`start` binds to `0.0.0.0:$PORT`. Build: `pnpm --filter share build`, start: `pnpm --filter share start`.
+Render web service (see root `render.yaml`): binds `0.0.0.0:$PORT`.

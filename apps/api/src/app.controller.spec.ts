@@ -22,7 +22,10 @@ describe('AppController', () => {
 
   describe('health', () => {
     it('should return ok', () => {
-      expect(appController.getHealth()).toEqual({ status: 'ok' });
+      expect(appController.getHealth()).toEqual({
+        status: 'ok',
+        databaseConfigured: false,
+      });
     });
   });
 });

@@ -1,0 +1,48 @@
+# It Depends staging on Render (Frankfurt ≈ Supabase eu-central-1)
+# Secrets with sync: false are prompted on first Blueprint apply / set in Dashboard.
+
+services:
+  - type: web
+    name: it-depends-api-staging
+    runtime: node
+    plan: free
+    region: frankfurt
+    branch: main
+    autoDeploy: true
+    buildCommand: corepack enable && pnpm install --frozen-lockfile && pnpm --filter api build
+    startCommand: pnpm --filter api start:prod
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_VERSION
+        value: "20"
+      - key: SUPABASE_URL
+        value: https://plhndfsccayusbrlbhvu.supabase.co
+      - key: DATABASE_URL
+        sync: false
+      - key: SUPABASE_SERVICE_ROLE_KEY
+        sync: false
+      - key: SUPABASE_ANON_KEY
+        sync: false
+      - key: SHARE_ORIGIN
+        value: https://it-depends-share-staging.onrender.com
+
+  - type: web
+    name: it-depends-share-staging
+    runtime: node
+    plan: free
+    region: frankfurt
+    branch: main
+    autoDeploy: true
+    buildCommand: corepack enable && pnpm install --frozen-lockfile && pnpm --filter share build
+    startCommand: pnpm --filter share start
+    envVars:
+      - key: NODE_VERSION
+        value: "20"
+      - key: NEXT_PUBLIC_API_BASE_URL
+        value: https://it-depends-api-staging.onrender.com
+      - key: NEXT_PUBLIC_SUPABASE_URL
+        value: https://plhndfsccayusbrlbhvu.supabase.co
+      - key: NEXT_PUBLIC_SUPABASE_ANON_KEY
+        sync: false
+      - key: NEXT_PUBLIC_SITE_URL
+        value: https://it-depends-share-staging.onrender.com

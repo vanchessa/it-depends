@@ -8,7 +8,7 @@ Scaffold only: layout, hello/health endpoints, no product features yet.
 
 | Path | Stack | Role |
 | --- | --- | --- |
-| `apps/ios` | Swift + SwiftUI | iOS client (source skeleton; open/generate Xcode project on macOS) |
+| `apps/ios` | Swift + SwiftUI | iOS client — open `apps/ios/ItDepends.xcodeproj` (display name It Depends, Bundle ID `com.itdepends.app`, iOS 17+) |
 | `apps/api` | NestJS + TypeScript | Backend API (Render-ready: `0.0.0.0:$PORT`) |
 | `apps/share` | Next.js | Public share pages (Render-ready: `0.0.0.0:$PORT`) |
 
@@ -62,9 +62,11 @@ See [`apps/ios/README.md`](apps/ios/README.md). Sources live under `apps/ios/ItD
 
 ## Deploy notes (Render)
 
+- Blueprint: root [`render.yaml`](render.yaml) — staging web services `it-depends-api-staging` + `it-depends-share-staging` (Frankfurt).
 - Bind HTTP to **`0.0.0.0`** and honor **`$PORT`** (already set in Nest `main.ts` and Next `start` / `dev` scripts).
-- Filesystem is ephemeral — do not rely on local disk for durable data.
-- Do not commit secrets; use Render env vars / secret groups.
+- Health: `GET /health` on API.
+- Filesystem is ephemeral — durable data in Supabase (`supabase/migrations`).
+- Do not commit secrets; use Render Dashboard for `DATABASE_URL` / service role / anon keys (see `.env.example` under `apps/api` and `apps/share`).
 
 ## Secrets
 
