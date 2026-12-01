@@ -62,7 +62,7 @@ See [`apps/ios/README.md`](apps/ios/README.md). Sources live under `apps/ios/ItD
 
 ## Deploy notes (Render)
 
-- Blueprint: root [`render.yaml`](render.yaml) — staging web services `it-depends-api-staging` + `it-depends-share-staging` (Frankfurt).
+- Blueprint: root [`render.yaml`](render.yaml) — Project **It Depends** with **Dev** (active) + **Prod** (keep suspended). One Nest API; Next share includes `/admin`.
 - Bind HTTP to **`0.0.0.0`** and honor **`$PORT`** (already set in Nest `main.ts` and Next `start` / `dev` scripts).
 - Health: `GET /health` on API.
 - Filesystem is ephemeral — durable data in Supabase (`supabase/migrations`).

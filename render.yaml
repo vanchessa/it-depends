@@ -1,49 +1,101 @@
-# It Depends staging on Render (Frankfurt ≈ Supabase eu-central-1)
-# Secrets with sync: false are prompted on first Blueprint apply / set in Dashboard.
+# It Depends on Render — Project layout (Frankfurt ≈ Supabase eu-central-1)
+# One Nest API serves app + admin; Next share hosts /d/* and /admin UI.
+# Service names must be unique across the whole workspace (not only per env).
+# Secrets: sync: false → set in Dashboard. Prod stays suspended until needed.
 
-services:
-  - type: web
-    name: it-depends-api-staging
-    runtime: node
-    plan: free
-    region: frankfurt
-    branch: main
-    autoDeploy: true
-    buildCommand: corepack enable && pnpm install --frozen-lockfile && pnpm --filter api build
-    startCommand: pnpm --filter api start:prod
-    healthCheckPath: /health
-    envVars:
-      - key: NODE_VERSION
-        value: "20"
-      - key: SUPABASE_URL
-        value: https://plhndfsccayusbrlbhvu.supabase.co
-      - key: DATABASE_URL
-        sync: false
-      - key: SUPABASE_SERVICE_ROLE_KEY
-        sync: false
-      - key: SUPABASE_ANON_KEY
-        sync: false
-      # After first Blueprint create, Render may append a suffix to the service name/URL.
-      - key: SHARE_ORIGIN
-        value: https://it-depends-share-staging-76bl.onrender.com
+projects:
+  - name: It Depends
+    environments:
+      - name: Dev
+        services:
+          - type: web
+            name: it-depends-api-dev
+            runtime: node
+            plan: free
+            region: frankfurt
+            branch: main
+            autoDeploy: true
+            buildCommand: corepack enable && pnpm install --frozen-lockfile && pnpm --filter api build
+            startCommand: pnpm --filter api start:prod
+            healthCheckPath: /health
+            envVars:
+              - key: NODE_VERSION
+                value: "20"
+              - key: SUPABASE_URL
+                value: https://plhndfsccayusbrlbhvu.supabase.co
+              - key: DATABASE_URL
+                sync: false
+              - key: SUPABASE_SERVICE_ROLE_KEY
+                sync: false
+              - key: SUPABASE_ANON_KEY
+                sync: false
+              - key: SHARE_ORIGIN
+                sync: false
 
-  - type: web
-    name: it-depends-share-staging
-    runtime: node
-    plan: free
-    region: frankfurt
-    branch: main
-    autoDeploy: true
-    buildCommand: corepack enable && pnpm install --frozen-lockfile && pnpm --filter share build
-    startCommand: pnpm --filter share start
-    envVars:
-      - key: NODE_VERSION
-        value: "20"
-      - key: NEXT_PUBLIC_API_BASE_URL
-        value: https://it-depends-api-staging-76bl.onrender.com
-      - key: NEXT_PUBLIC_SUPABASE_URL
-        value: https://plhndfsccayusbrlbhvu.supabase.co
-      - key: NEXT_PUBLIC_SUPABASE_ANON_KEY
-        sync: false
-      - key: NEXT_PUBLIC_SITE_URL
-        value: https://it-depends-share-staging-76bl.onrender.com
+          - type: web
+            name: it-depends-share-dev
+            runtime: node
+            plan: free
+            region: frankfurt
+            branch: main
+            autoDeploy: true
+            buildCommand: corepack enable && pnpm install --frozen-lockfile && pnpm --filter share build
+            startCommand: pnpm --filter share start
+            envVars:
+              - key: NODE_VERSION
+                value: "20"
+              - key: NEXT_PUBLIC_API_BASE_URL
+                sync: false
+              - key: NEXT_PUBLIC_SUPABASE_URL
+                value: https://plhndfsccayusbrlbhvu.supabase.co
+              - key: NEXT_PUBLIC_SUPABASE_ANON_KEY
+                sync: false
+              - key: NEXT_PUBLIC_SITE_URL
+                sync: false
+
+      - name: Prod
+        services:
+          - type: web
+            name: it-depends-api-prod
+            runtime: node
+            plan: free
+            region: frankfurt
+            branch: main
+            autoDeploy: false
+            buildCommand: corepack enable && pnpm install --frozen-lockfile && pnpm --filter api build
+            startCommand: pnpm --filter api start:prod
+            healthCheckPath: /health
+            envVars:
+              - key: NODE_VERSION
+                value: "20"
+              - key: SUPABASE_URL
+                sync: false
+              - key: DATABASE_URL
+                sync: false
+              - key: SUPABASE_SERVICE_ROLE_KEY
+                sync: false
+              - key: SUPABASE_ANON_KEY
+                sync: false
+              - key: SHARE_ORIGIN
+                sync: false
+
+          - type: web
+            name: it-depends-share-prod
+            runtime: node
+            plan: free
+            region: frankfurt
+            branch: main
+            autoDeploy: false
+            buildCommand: corepack enable && pnpm install --frozen-lockfile && pnpm --filter share build
+            startCommand: pnpm --filter share start
+            envVars:
+              - key: NODE_VERSION
+                value: "20"
+              - key: NEXT_PUBLIC_API_BASE_URL
+                sync: false
+              - key: NEXT_PUBLIC_SUPABASE_URL
+                sync: false
+              - key: NEXT_PUBLIC_SUPABASE_ANON_KEY
+                sync: false
+              - key: NEXT_PUBLIC_SITE_URL
+                sync: false
