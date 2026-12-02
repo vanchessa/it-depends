@@ -1,0 +1,686 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "Hi, I'm Doc": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hi, I'm Doc"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Привіт, я Док"
+          }
+        }
+      }
+    },
+    "I've seen it all: \"tiny little buttons\", vanishing stakeholders, and a Swagger demo instead of a button. Every day I'll give you one work dilemma. There's no right answer. Get used to it, nobody's seen one on a real project either.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "I've seen it all: \"tiny little buttons\", vanishing stakeholders, and a Swagger demo instead of a button. Every day I'll give you one work dilemma. There's no right answer. Get used to it, nobody's seen one on a real project either."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Я бачив усе: «маленькі кнопочки», стейкхолдерів, які зникають, і демо зі Swagger замість кнопки. Щодня даватиму тобі одну робочу дилему. Правильної відповіді не буде. Звикай, на проєктах її теж ніхто не бачив."
+          }
+        }
+      }
+    },
+    "Fine, go on": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fine, go on"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ну давай"
+          }
+        }
+      }
+    },
+    "Skip": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skip"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Пропустити"
+          }
+        }
+      }
+    },
+    "Your level? Be honest": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your level? Be honest"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Твій рівень? Чесно"
+          }
+        }
+      }
+    },
+    "Next": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Next"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Далі"
+          }
+        }
+      }
+    },
+    "I know what a backlog is. I still believe requirements can be final": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "I know what a backlog is. I still believe requirements can be final"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Вже знаю, що таке беклог. Ще вірю, що вимоги бувають фінальні"
+          }
+        }
+      }
+    },
+    "Great. Mistakes are free here. On a project the client pays for them. Then you do.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Great. Mistakes are free here. On a project the client pays for them. Then you do."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Чудово. Тут помилятися безкоштовно. На проєкті за це платить клієнт. А потім ти."
+          }
+        }
+      }
+    },
+    "I write user stories with my eyes closed. Refinement opens them": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "I write user stories with my eyes closed. Refinement opens them"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Пишу user stories із заплющеними очима. Розплющую їх на refinement"
+          }
+        }
+      }
+    },
+    "The most dangerous level: plenty of confidence, not many scars yet.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The most dangerous level: plenty of confidence, not many scars yet."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Найнебезпечніший рівень: впевненості вже багато, шрамів ще мало."
+          }
+        }
+      }
+    },
+    "I hear \"it's just fifteen minutes\" and start counting the days": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "I hear \"it's just fifteen minutes\" and start counting the days"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Чую «це ж п’ятнадцять хвилин» і вже рахую, скільки це днів"
+          }
+        }
+      }
+    },
+    "Oh, a colleague. So you already know all estimates lie.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oh, a colleague. So you already know all estimates lie."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "О, колега. Значить, ти вже знаєш, що всі оцінки брешуть."
+          }
+        }
+      }
+    },
+    "My dilemmas are about people now. And a bit about budget": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "My dilemmas are about people now. And a bit about budget"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Мої дилеми тепер про людей. І трохи про бюджет"
+          }
+        }
+      }
+    },
+    "My condolences. Now your dilemmas come with people. And a calendar with zero free slots.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "My condolences. Now your dilemmas come with people. And a calendar with zero free slots."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Співчуваю. Тепер у твоїх дилемах ще й люди. І календар без жодного вільного слота."
+          }
+        }
+      }
+    },
+    "One formal question. The lawyers insisted.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "One formal question. The lawyers insisted."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Одне формальне питання. Юристи наполягали."
+          }
+        }
+      }
+    },
+    "Help make the app better?": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Help make the app better?"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Допоможеш зробити застосунок кращим?"
+          }
+        }
+      }
+    },
+    "We count which dilemmas get opened and read to the end": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "We count which dilemmas get opened and read to the end"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Рахуємо, які дилеми відкривають і дочитують"
+          }
+        }
+      }
+    },
+    "No name, email, or Apple and Google data": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No name, email, or Apple and Google data"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Без імені, email чи даних Apple і Google"
+          }
+        }
+      }
+    },
+    "Dilemma votes power \"How others chose\" and are always stored": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dilemma votes power \"How others chose\" and are always stored"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Голоси в дилемах потрібні для «Як обрали інші» і зберігаються завжди"
+          }
+        }
+      }
+    },
+    "You can change this anytime in Profile.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "You can change this anytime in Profile."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Змінити можна будь-коли в Профілі."
+          }
+        }
+      }
+    },
+    "Privacy Policy": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Privacy Policy"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Політика конфіденційності"
+          }
+        }
+      }
+    },
+    "Yes, count me in": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yes, count me in"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Так, рахуйте"
+          }
+        }
+      }
+    },
+    "No, thanks": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No, thanks"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ні, дякую"
+          }
+        }
+      }
+    },
+    "Thanks. I promise not to sell you to advertisers. There aren't any here.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thanks. I promise not to sell you to advertisers. There aren't any here."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Дякую. Обіцяю не продавати тебе рекламщикам. Їх тут просто немає."
+          }
+        }
+      }
+    },
+    "Fair. Respect. We'll only count anonymous views.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fair. Respect. We'll only count anonymous views."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Чесно. Поважаю. Рахуємо лише анонімні перегляди."
+          }
+        }
+      }
+    },
+    "Doc": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Doc"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Док"
+          }
+        }
+      }
+    },
+    "Doc, the app's guide, waving": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Doc, the app's guide, waving"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Док, гід застосунку, махає рукою"
+          }
+        }
+      }
+    },
+    "Dilemmas": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dilemmas"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Дилеми"
+          }
+        }
+      }
+    },
+    "Practice": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Practice"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Практика"
+          }
+        }
+      }
+    },
+    "Topics": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Topics"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Топіки"
+          }
+        }
+      }
+    },
+    "Profile": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Profile"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Профіль"
+          }
+        }
+      }
+    },
+    "Reset onboarding": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reset onboarding"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Скинути онбординг"
+          }
+        }
+      }
+    },
+    "We count which dilemmas get opened and read to the end. No name, email, or Apple and Google data. Dilemma votes power \"How others chose\" and are always stored. You can change analytics consent in Profile.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "We count which dilemmas get opened and read to the end. No name, email, or Apple and Google data. Dilemma votes power \"How others chose\" and are always stored. You can change analytics consent in Profile."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Рахуємо, які дилеми відкривають і дочитують. Без імені, email чи даних Apple і Google. Голоси в дилемах потрібні для «Як обрали інші» і зберігаються завжди. Згоду на аналітику можна змінити в Профілі."
+          }
+        }
+      }
+    },
+    "Language · English ›": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Language · English ›"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Мова · Українська ›"
+          }
+        }
+      }
+    },
+    "Opens iOS Settings. The app will restart, I'll have time to make coffee.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opens iOS Settings. The app will restart, I'll have time to make coffee."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Відкриє налаштування iOS. Застосунок перезапуститься, я встигну заварити каву."
+          }
+        }
+      }
+    },
+    "No Language option? Add Ukrainian in Settings → General → Language & Region": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No Language option? Add Ukrainian in Settings → General → Language & Region"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Пункту “Мова” немає? Додай англійську в Параметри → Загальні → Мова й регіон"
+          }
+        }
+      }
+    },
+    "Language, English, button. Opens iOS Settings": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Language, English, button. Opens iOS Settings"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Мова, українська, кнопка. Відкриває налаштування iOS"
+          }
+        }
+      }
+    },
+    "Step %lld of %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Step %lld of %lld"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Крок %lld з %lld"
+          }
+        }
+      }
+    },
+    "selected, %lld of %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "selected, %lld of %lld"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "обрано, %lld з %lld"
+          }
+        }
+      }
+    },
+    "%lld of %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld of %lld"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld з %lld"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

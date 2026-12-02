@@ -3,13 +3,39 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 56;
+	objectVersion = 60;
 	objects = {
 
 /* Begin PBXBuildFile section */
 		A10000000000000000000001 /* ItDependsApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000011 /* ItDependsApp.swift */; };
 		A10000000000000000000002 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000012 /* ContentView.swift */; };
 		A10000000000000000000003 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000013 /* Assets.xcassets */; };
+		A10000000000000000000004 /* DesignSystem/AppColor.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000014 /* DesignSystem/AppColor.swift */; };
+		A10000000000000000000005 /* DesignSystem/Buttons/PrimaryButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000015 /* DesignSystem/Buttons/PrimaryButton.swift */; };
+		A10000000000000000000006 /* DesignSystem/Buttons/SkipActionButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000016 /* DesignSystem/Buttons/SkipActionButton.swift */; };
+		A10000000000000000000007 /* DesignSystem/Text/ScreenTitle.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000017 /* DesignSystem/Text/ScreenTitle.swift */; };
+		A10000000000000000000008 /* DesignSystem/Text/BodyText.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000018 /* DesignSystem/Text/BodyText.swift */; };
+		A10000000000000000000009 /* Features/Onboarding/Components/OnboardingProgress.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000019 /* Features/Onboarding/Components/OnboardingProgress.swift */; };
+		A1000000000000000000000A /* Features/Onboarding/Components/OnboardingTopBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000001A /* Features/Onboarding/Components/OnboardingTopBar.swift */; };
+		A1000000000000000000000B /* Features/Onboarding/Components/DocPortrait.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000001B /* Features/Onboarding/Components/DocPortrait.swift */; };
+		A1000000000000000000000C /* Features/Onboarding/WelcomeOnboardingScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000001C /* Features/Onboarding/WelcomeOnboardingScreen.swift */; };
+		A1000000000000000000000D /* DesignSystem/Buttons/SecondaryButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000001D /* DesignSystem/Buttons/SecondaryButton.swift */; };
+		A1000000000000000000000E /* Features/Onboarding/OnboardingStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000001E /* Features/Onboarding/OnboardingStore.swift */; };
+		A1000000000000000000000F /* Features/Onboarding/OnboardingCopy.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000001F /* Features/Onboarding/OnboardingCopy.swift */; };
+		A10000000000000000000023 /* Features/Onboarding/Components/LevelOptionCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000033 /* Features/Onboarding/Components/LevelOptionCard.swift */; };
+		A10000000000000000000024 /* Features/Onboarding/Components/DocReactionBubble.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000034 /* Features/Onboarding/Components/DocReactionBubble.swift */; };
+		A10000000000000000000025 /* Features/Onboarding/Components/ConsentBullet.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000035 /* Features/Onboarding/Components/ConsentBullet.swift */; };
+		A10000000000000000000026 /* Features/Onboarding/LevelOnboardingScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000036 /* Features/Onboarding/LevelOnboardingScreen.swift */; };
+		A10000000000000000000027 /* Features/Onboarding/ConsentOnboardingScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000037 /* Features/Onboarding/ConsentOnboardingScreen.swift */; };
+		A10000000000000000000028 /* Features/Onboarding/PrivacyPolicyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000038 /* Features/Onboarding/PrivacyPolicyView.swift */; };
+		A10000000000000000000029 /* Features/Onboarding/OnboardingFlow.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000039 /* Features/Onboarding/OnboardingFlow.swift */; };
+		A1000000000000000000002A /* Features/Main/DilemmasScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000003A /* Features/Main/DilemmasScreen.swift */; };
+		A1000000000000000000002B /* Features/Main/AppShell.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000003B /* Features/Main/AppShell.swift */; };
+		A1000000000000000000002C /* Features/Main/ProfileScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000003C /* Features/Main/ProfileScreen.swift */; };
+		A1000000000000000000002D /* Features/Main/Components/ResetOnboardingButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000003D /* Features/Main/Components/ResetOnboardingButton.swift */; };
+		A1000000000000000000002E /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000003E /* Localizable.xcstrings */; };
+		A1000000000000000000002F /* Features/Language/AppLanguage.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000003F /* Features/Language/AppLanguage.swift */; };
+		A1000000000000000000004A /* Features/Language/LanguageSettingsRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000004B /* Features/Language/LanguageSettingsRow.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -17,6 +43,32 @@
 		A10000000000000000000011 /* ItDependsApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ItDependsApp.swift; sourceTree = "<group>"; };
 		A10000000000000000000012 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		A10000000000000000000013 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A10000000000000000000014 /* DesignSystem/AppColor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesignSystem/AppColor.swift; sourceTree = "<group>"; };
+		A10000000000000000000015 /* DesignSystem/Buttons/PrimaryButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesignSystem/Buttons/PrimaryButton.swift; sourceTree = "<group>"; };
+		A10000000000000000000016 /* DesignSystem/Buttons/SkipActionButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesignSystem/Buttons/SkipActionButton.swift; sourceTree = "<group>"; };
+		A10000000000000000000017 /* DesignSystem/Text/ScreenTitle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesignSystem/Text/ScreenTitle.swift; sourceTree = "<group>"; };
+		A10000000000000000000018 /* DesignSystem/Text/BodyText.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesignSystem/Text/BodyText.swift; sourceTree = "<group>"; };
+		A10000000000000000000019 /* Features/Onboarding/Components/OnboardingProgress.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Onboarding/Components/OnboardingProgress.swift; sourceTree = "<group>"; };
+		A1000000000000000000001A /* Features/Onboarding/Components/OnboardingTopBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Onboarding/Components/OnboardingTopBar.swift; sourceTree = "<group>"; };
+		A1000000000000000000001B /* Features/Onboarding/Components/DocPortrait.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Onboarding/Components/DocPortrait.swift; sourceTree = "<group>"; };
+		A1000000000000000000001C /* Features/Onboarding/WelcomeOnboardingScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Onboarding/WelcomeOnboardingScreen.swift; sourceTree = "<group>"; };
+		A1000000000000000000001D /* DesignSystem/Buttons/SecondaryButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesignSystem/Buttons/SecondaryButton.swift; sourceTree = "<group>"; };
+		A1000000000000000000001E /* Features/Onboarding/OnboardingStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Onboarding/OnboardingStore.swift; sourceTree = "<group>"; };
+		A1000000000000000000001F /* Features/Onboarding/OnboardingCopy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Onboarding/OnboardingCopy.swift; sourceTree = "<group>"; };
+		A10000000000000000000033 /* Features/Onboarding/Components/LevelOptionCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Onboarding/Components/LevelOptionCard.swift; sourceTree = "<group>"; };
+		A10000000000000000000034 /* Features/Onboarding/Components/DocReactionBubble.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Onboarding/Components/DocReactionBubble.swift; sourceTree = "<group>"; };
+		A10000000000000000000035 /* Features/Onboarding/Components/ConsentBullet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Onboarding/Components/ConsentBullet.swift; sourceTree = "<group>"; };
+		A10000000000000000000036 /* Features/Onboarding/LevelOnboardingScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Onboarding/LevelOnboardingScreen.swift; sourceTree = "<group>"; };
+		A10000000000000000000037 /* Features/Onboarding/ConsentOnboardingScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Onboarding/ConsentOnboardingScreen.swift; sourceTree = "<group>"; };
+		A10000000000000000000038 /* Features/Onboarding/PrivacyPolicyView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Onboarding/PrivacyPolicyView.swift; sourceTree = "<group>"; };
+		A10000000000000000000039 /* Features/Onboarding/OnboardingFlow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Onboarding/OnboardingFlow.swift; sourceTree = "<group>"; };
+		A1000000000000000000003A /* Features/Main/DilemmasScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Main/DilemmasScreen.swift; sourceTree = "<group>"; };
+		A1000000000000000000003B /* Features/Main/AppShell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Main/AppShell.swift; sourceTree = "<group>"; };
+		A1000000000000000000003C /* Features/Main/ProfileScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Main/ProfileScreen.swift; sourceTree = "<group>"; };
+		A1000000000000000000003D /* Features/Main/Components/ResetOnboardingButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Main/Components/ResetOnboardingButton.swift; sourceTree = "<group>"; };
+		A1000000000000000000003E /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
+		A1000000000000000000003F /* Features/Language/AppLanguage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Language/AppLanguage.swift; sourceTree = "<group>"; };
+		A1000000000000000000004B /* Features/Language/LanguageSettingsRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Language/LanguageSettingsRow.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -43,6 +95,32 @@
 			children = (
 				A10000000000000000000011 /* ItDependsApp.swift */,
 				A10000000000000000000012 /* ContentView.swift */,
+				A10000000000000000000014 /* DesignSystem/AppColor.swift */,
+				A10000000000000000000015 /* DesignSystem/Buttons/PrimaryButton.swift */,
+				A10000000000000000000016 /* DesignSystem/Buttons/SkipActionButton.swift */,
+				A10000000000000000000017 /* DesignSystem/Text/ScreenTitle.swift */,
+				A10000000000000000000018 /* DesignSystem/Text/BodyText.swift */,
+				A10000000000000000000019 /* Features/Onboarding/Components/OnboardingProgress.swift */,
+				A1000000000000000000001A /* Features/Onboarding/Components/OnboardingTopBar.swift */,
+				A1000000000000000000001B /* Features/Onboarding/Components/DocPortrait.swift */,
+				A1000000000000000000001C /* Features/Onboarding/WelcomeOnboardingScreen.swift */,
+				A1000000000000000000001D /* DesignSystem/Buttons/SecondaryButton.swift */,
+				A1000000000000000000001E /* Features/Onboarding/OnboardingStore.swift */,
+				A1000000000000000000001F /* Features/Onboarding/OnboardingCopy.swift */,
+				A10000000000000000000033 /* Features/Onboarding/Components/LevelOptionCard.swift */,
+				A10000000000000000000034 /* Features/Onboarding/Components/DocReactionBubble.swift */,
+				A10000000000000000000035 /* Features/Onboarding/Components/ConsentBullet.swift */,
+				A10000000000000000000036 /* Features/Onboarding/LevelOnboardingScreen.swift */,
+				A10000000000000000000037 /* Features/Onboarding/ConsentOnboardingScreen.swift */,
+				A10000000000000000000038 /* Features/Onboarding/PrivacyPolicyView.swift */,
+				A10000000000000000000039 /* Features/Onboarding/OnboardingFlow.swift */,
+				A1000000000000000000003A /* Features/Main/DilemmasScreen.swift */,
+				A1000000000000000000003B /* Features/Main/AppShell.swift */,
+				A1000000000000000000003C /* Features/Main/ProfileScreen.swift */,
+				A1000000000000000000003D /* Features/Main/Components/ResetOnboardingButton.swift */,
+				A1000000000000000000003F /* Features/Language/AppLanguage.swift */,
+				A1000000000000000000004B /* Features/Language/LanguageSettingsRow.swift */,
+				A1000000000000000000003E /* Localizable.xcstrings */,
 				A10000000000000000000013 /* Assets.xcassets */,
 			);
 			path = ItDepends;
@@ -116,6 +194,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				A10000000000000000000003 /* Assets.xcassets in Resources */,
+				A1000000000000000000002E /* Localizable.xcstrings in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -128,6 +207,31 @@
 			files = (
 				A10000000000000000000001 /* ItDependsApp.swift in Sources */,
 				A10000000000000000000002 /* ContentView.swift in Sources */,
+				A10000000000000000000004 /* DesignSystem/AppColor.swift in Sources */,
+				A10000000000000000000005 /* DesignSystem/Buttons/PrimaryButton.swift in Sources */,
+				A10000000000000000000006 /* DesignSystem/Buttons/SkipActionButton.swift in Sources */,
+				A10000000000000000000007 /* DesignSystem/Text/ScreenTitle.swift in Sources */,
+				A10000000000000000000008 /* DesignSystem/Text/BodyText.swift in Sources */,
+				A10000000000000000000009 /* Features/Onboarding/Components/OnboardingProgress.swift in Sources */,
+				A1000000000000000000000A /* Features/Onboarding/Components/OnboardingTopBar.swift in Sources */,
+				A1000000000000000000000B /* Features/Onboarding/Components/DocPortrait.swift in Sources */,
+				A1000000000000000000000C /* Features/Onboarding/WelcomeOnboardingScreen.swift in Sources */,
+				A1000000000000000000000D /* DesignSystem/Buttons/SecondaryButton.swift in Sources */,
+				A1000000000000000000000E /* Features/Onboarding/OnboardingStore.swift in Sources */,
+				A1000000000000000000000F /* Features/Onboarding/OnboardingCopy.swift in Sources */,
+				A10000000000000000000023 /* Features/Onboarding/Components/LevelOptionCard.swift in Sources */,
+				A10000000000000000000024 /* Features/Onboarding/Components/DocReactionBubble.swift in Sources */,
+				A10000000000000000000025 /* Features/Onboarding/Components/ConsentBullet.swift in Sources */,
+				A10000000000000000000026 /* Features/Onboarding/LevelOnboardingScreen.swift in Sources */,
+				A10000000000000000000027 /* Features/Onboarding/ConsentOnboardingScreen.swift in Sources */,
+				A10000000000000000000028 /* Features/Onboarding/PrivacyPolicyView.swift in Sources */,
+				A10000000000000000000029 /* Features/Onboarding/OnboardingFlow.swift in Sources */,
+				A1000000000000000000002A /* Features/Main/DilemmasScreen.swift in Sources */,
+				A1000000000000000000002B /* Features/Main/AppShell.swift in Sources */,
+				A1000000000000000000002C /* Features/Main/ProfileScreen.swift in Sources */,
+				A1000000000000000000002D /* Features/Main/Components/ResetOnboardingButton.swift in Sources */,
+				A1000000000000000000002F /* Features/Language/AppLanguage.swift in Sources */,
+				A1000000000000000000004A /* Features/Language/LanguageSettingsRow.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -177,10 +281,12 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = "";
+				DEVELOPMENT_TEAM = R89J6CD2Z4;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDevelopmentRegion = en;
 				INFOPLIST_KEY_CFBundleDisplayName = "It Depends";
+				INFOPLIST_FILE = ItDepends/Info.plist;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.business";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -207,10 +313,12 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = "";
+				DEVELOPMENT_TEAM = R89J6CD2Z4;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDevelopmentRegion = en;
 				INFOPLIST_KEY_CFBundleDisplayName = "It Depends";
+				INFOPLIST_FILE = ItDepends/Info.plist;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.business";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
