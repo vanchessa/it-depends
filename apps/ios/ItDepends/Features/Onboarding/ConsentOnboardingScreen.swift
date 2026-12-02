@@ -9,7 +9,7 @@ struct ConsentOnboardingScreen: View {
 
     var body: some View {
         VStack(spacing: 0) {
-            OnboardingTopBar(current: 2, total: 3)
+            OnboardingTopBar()
             ScrollView {
                 VStack(alignment: .leading, spacing: 16) {
                     DocReactionBubble(name: copy.docName, text: copy.consentDocLine)
@@ -28,16 +28,18 @@ struct ConsentOnboardingScreen: View {
                 .padding(.horizontal, 16)
                 .padding(.bottom, 16)
             }
-            VStack(spacing: 8) {
-                PrimaryButton(title: copy.yes) { onAnswer(true) }
-                SecondaryButton(title: copy.no) { onAnswer(false) }
+            VStack(spacing: 16) {
+                OnboardingProgress(current: 2, total: 3)
+                VStack(spacing: 8) {
+                    PrimaryButton(title: copy.yes) { onAnswer(true) }
+                    SecondaryButton(title: copy.no) { onAnswer(false) }
+                }
             }
             .padding(.horizontal, 16)
             .padding(.top, 8)
             .padding(.bottom, 8)
         }
         .background(AppColor.surface)
-        .toolbar(.hidden, for: .navigationBar)
         .onAppear { store.markStep(.consent) }
         .sheet(isPresented: $showsPrivacy) {
             PrivacyPolicyView(title: copy.privacyTitle, text: copy.privacyBody)

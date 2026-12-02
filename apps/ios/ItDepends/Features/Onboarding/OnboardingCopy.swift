@@ -8,7 +8,8 @@ struct LevelCopy {
 
 struct OnboardingCopy {
     let helloTitle: String
-    let helloBody: String
+    let helloLead: String
+    let helloRest: String
     let helloButton: String
     let skip: String
     let levelTitle: String
@@ -36,7 +37,8 @@ struct OnboardingCopy {
     static var current: OnboardingCopy {
         OnboardingCopy(
             helloTitle: L("Hi, I'm Doc"),
-            helloBody: L("I've seen it all: \"tiny little buttons\", vanishing stakeholders, and a Swagger demo instead of a button. Every day I'll give you one work dilemma. There's no right answer. Get used to it, nobody's seen one on a real project either."),
+            helloLead: L("I've seen it all: \"tiny little buttons\", vanishing stakeholders, and a Swagger demo instead of a button."),
+            helloRest: L("Every day I'll give you one work dilemma. There's no right answer. Get used to it, nobody's seen one on a real project either."),
             helloButton: L("Fine, go on"),
             skip: L("Skip"),
             levelTitle: L("Your level? Be honest"),

@@ -4,9 +4,13 @@ struct PrimaryButton: View {
     let title: String
     var isEnabled: Bool = true
     let action: () -> Void
+    @State private var presses = 0
 
     var body: some View {
-        Button(action: action) {
+        Button {
+            presses += 1
+            action()
+        } label: {
             Text(title)
                 .font(.system(size: 17, weight: .semibold))
                 .foregroundStyle(isEnabled ? AppColor.onAccent : AppColor.buttonDisabledText)
@@ -17,5 +21,6 @@ struct PrimaryButton: View {
         }
         .buttonStyle(.plain)
         .disabled(!isEnabled)
+        .sensoryFeedback(.impact(weight: .medium), trigger: presses)
     }
 }

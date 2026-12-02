@@ -1,21 +1,17 @@
 import SwiftUI
 
 struct OnboardingTopBar: View {
-    let current: Int
-    let total: Int
     var skipTitle: String?
     var onSkip: () -> Void = {}
 
     var body: some View {
-        ZStack {
-            OnboardingProgress(current: current, total: total)
+        HStack {
+            Spacer()
             if let skipTitle {
-                HStack {
-                    Spacer()
-                    SkipActionButton(title: skipTitle, action: onSkip)
-                }
+                SkipActionButton(title: skipTitle, action: onSkip)
             }
         }
+        .frame(minHeight: 44)
         .padding(.horizontal, 16)
         .padding(.top, 4)
         .padding(.bottom, 8)

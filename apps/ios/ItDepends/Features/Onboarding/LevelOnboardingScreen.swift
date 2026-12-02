@@ -8,7 +8,7 @@ struct LevelOnboardingScreen: View {
 
     var body: some View {
         VStack(spacing: 0) {
-            OnboardingTopBar(current: 1, total: 3, skipTitle: copy.skip, onSkip: onSkip)
+            OnboardingTopBar(skipTitle: copy.skip, onSkip: onSkip)
             ScrollView {
                 VStack(alignment: .leading, spacing: 12) {
                     ScreenTitle(text: copy.levelTitle)
@@ -22,13 +22,16 @@ struct LevelOnboardingScreen: View {
                 .padding(.horizontal, 16)
                 .padding(.bottom, 16)
             }
-            PrimaryButton(title: copy.next, isEnabled: store.level != nil, action: onContinue)
-                .padding(.horizontal, 16)
-                .padding(.top, 8)
-                .padding(.bottom, 8)
+            .scrollBounceBehavior(.basedOnSize)
+            VStack(spacing: 16) {
+                OnboardingProgress(current: 1, total: 3)
+                PrimaryButton(title: copy.next, isEnabled: store.level != nil, action: onContinue)
+            }
+            .padding(.horizontal, 16)
+            .padding(.top, 8)
+            .padding(.bottom, 8)
         }
         .background(AppColor.surface)
-        .toolbar(.hidden, for: .navigationBar)
         .onAppear { store.markStep(.level) }
     }
 
@@ -67,4 +70,11 @@ struct LevelOnboardingScreen: View {
     store.select(.middle)
     return LevelOnboardingScreen(store: store, copy: .current, onContinue: {}, onSkip: {})
         .preferredColorScheme(.dark)
+}
+
+#Preview("SE, large type") {
+    let store = OnboardingStore()
+    store.select(.senior)
+    return LevelOnboardingScreen(store: store, copy: .current, onContinue: {}, onSkip: {})
+        .environment(\.dynamicTypeSize, .accessibility3)
 }

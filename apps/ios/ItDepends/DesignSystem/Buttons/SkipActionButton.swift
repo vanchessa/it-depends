@@ -8,7 +8,7 @@ struct SkipActionButton: View {
         Button(action: action) {
             Text(title)
                 .font(.system(size: 17))
-                .foregroundStyle(AppColor.skip)
+                .foregroundStyle(AppColor.body)
                 .frame(minHeight: 44)
         }
         .buttonStyle(.plain)

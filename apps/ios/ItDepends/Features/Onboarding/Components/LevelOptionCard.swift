@@ -7,24 +7,26 @@ struct LevelOptionCard: View {
     let position: Int
     let total: Int
     let action: () -> Void
+    @ScaledMetric(relativeTo: .body) private var titleSize: CGFloat = 17
+    @ScaledMetric(relativeTo: .subheadline) private var detailSize: CGFloat = 15
 
     var body: some View {
         Button(action: action) {
             HStack(alignment: .center, spacing: 12) {
                 VStack(alignment: .leading, spacing: 4) {
                     Text(title)
-                        .font(.system(size: 17, weight: .semibold))
+                        .font(.system(size: titleSize, weight: .semibold))
                         .foregroundStyle(AppColor.title)
                     Text(detail)
-                        .font(.system(size: 15))
-                        .foregroundStyle(AppColor.body)
+                        .font(.system(size: detailSize))
+                        .foregroundStyle(AppColor.secondary)
                         .fixedSize(horizontal: false, vertical: true)
                 }
                 .frame(maxWidth: .infinity, alignment: .leading)
                 RadioMark(isSelected: isSelected)
             }
             .padding(16)
-            .background(isSelected ? AppColor.selectionFill : AppColor.surface)
+            .background(isSelected ? AppColor.selectionFill : AppColor.cloud)
             .clipShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
             .overlay(
                 RoundedRectangle(cornerRadius: 16, style: .continuous)
@@ -49,7 +51,7 @@ private struct RadioMark: View {
     var body: some View {
         ZStack {
             Circle()
-                .stroke(isSelected ? AppColor.accent : AppColor.cardBorder, lineWidth: 1.5)
+                .stroke(isSelected ? AppColor.accent : AppColor.secondary, lineWidth: 1.5)
                 .frame(width: 22, height: 22)
             if isSelected {
                 Circle()

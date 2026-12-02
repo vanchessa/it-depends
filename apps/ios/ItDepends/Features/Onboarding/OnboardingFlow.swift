@@ -1,4 +1,5 @@
 import SwiftUI
+import UIKit
 
 struct OnboardingFlow: View {
     @ObservedObject var store: OnboardingStore
@@ -13,20 +14,34 @@ struct OnboardingFlow: View {
     var body: some View {
         NavigationStack(path: $path) {
             WelcomeOnboardingScreen(copy: copy, onContinue: openLevel, onSkip: openConsentSkippingLevel)
+                .onboardingNavigation()
                 .navigationDestination(for: OnboardingRoute.self) { route in
                     switch route {
                     case .level:
                         LevelOnboardingScreen(store: store, copy: copy, onContinue: openConsent, onSkip: skipLevel)
+                            .onboardingNavigation()
                     case .consent:
                         ConsentOnboardingScreen(store: store, copy: copy, onAnswer: finish)
+                            .onboardingNavigation()
                     }
                 }
-                .toolbar(.hidden, for: .navigationBar)
                 .onAppear {
-                    if path.isEmpty {
-                        store.markStep(.hello)
-                    }
+                    recordStep(for: path)
                 }
+                .onChange(of: path) { _, newPath in
+                    recordStep(for: newPath)
+                }
+        }
+    }
+
+    private func recordStep(for path: [OnboardingRoute]) {
+        switch path.last {
+        case nil:
+            store.markStep(.hello)
+        case .level:
+            store.markStep(.level)
+        case .consent:
+            store.markStep(.consent)
         }
     }
 
@@ -50,5 +65,66 @@ struct OnboardingFlow: View {
 
     private func finish(_ granted: Bool) {
         store.complete(granted: granted, message: granted ? copy.toastYes : copy.toastNo)
+    }
+}
+
+private extension View {
+    func onboardingNavigation() -> some View {
+        toolbar(.hidden, for: .navigationBar)
+            .background(OnboardingPopGestureEnabler())
+    }
+}
+
+private struct OnboardingPopGestureEnabler: UIViewControllerRepresentable {
+    func makeCoordinator() -> Coordinator {
+        Coordinator()
+    }
+
+    func makeUIViewController(context: Context) -> HostController {
+        HostController(coordinator: context.coordinator)
+    }
+
+    func updateUIViewController(_ uiViewController: HostController, context: Context) {
+        uiViewController.coordinator.install(on: uiViewController)
+    }
+
+    final class HostController: UIViewController {
+        let coordinator: Coordinator
+
+        init(coordinator: Coordinator) {
+            self.coordinator = coordinator
+            super.init(nibName: nil, bundle: nil)
+        }
+
+        @available(*, unavailable)
+        required init?(coder: NSCoder) {
+            fatalError("init(coder:) is not used")
+        }
+
+        override func viewDidLoad() {
+            super.viewDidLoad()
+            view.backgroundColor = .clear
+            view.isUserInteractionEnabled = false
+        }
+
+        override func viewDidAppear(_ animated: Bool) {
+            super.viewDidAppear(animated)
+            coordinator.install(on: self)
+        }
+    }
+
+    final class Coordinator: NSObject, UIGestureRecognizerDelegate {
+        private weak var navigationController: UINavigationController?
+
+        func install(on controller: UIViewController) {
+            guard let navigationController = controller.navigationController else { return }
+            self.navigationController = navigationController
+            navigationController.interactivePopGestureRecognizer?.isEnabled = true
+            navigationController.interactivePopGestureRecognizer?.delegate = self
+        }
+
+        func gestureRecognizerShouldBegin(_ gestureRecognizer: UIGestureRecognizer) -> Bool {
+            (navigationController?.viewControllers.count ?? 0) > 1
+        }
     }
 }
