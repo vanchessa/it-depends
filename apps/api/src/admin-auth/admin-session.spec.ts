@@ -1,10 +1,6 @@
 import { HttpException, UnauthorizedException } from '@nestjs/common';
 import { AdminAuthService } from './admin-auth.service';
-import {
-  issueSession,
-  readSession,
-  readSessionConfig,
-} from './admin-session';
+import { issueSession, readSession, readSessionConfig } from './admin-session';
 
 const env = {
   ADMIN_LOGIN: 'ivan',
@@ -49,8 +45,10 @@ describe('admin session', () => {
 
   it('returns the same error for a wrong login and a wrong password', () => {
     const service = new AdminAuthService();
-    const wrongLogin = () => service.login({ login: 'nope', password: 'correct-horse' }, '10.0.0.1');
-    const wrongPassword = () => service.login({ login: 'ivan', password: 'nope' }, '10.0.0.2');
+    const wrongLogin = () =>
+      service.login({ login: 'nope', password: 'correct-horse' }, '10.0.0.1');
+    const wrongPassword = () =>
+      service.login({ login: 'ivan', password: 'nope' }, '10.0.0.2');
 
     expect(wrongLogin).toThrow(UnauthorizedException);
     expect(wrongPassword).toThrow(UnauthorizedException);
@@ -60,16 +58,22 @@ describe('admin session', () => {
   it('locks an address after repeated failures', () => {
     const service = new AdminAuthService();
     for (let attempt = 0; attempt < 7; attempt += 1) {
-      expect(statusOf(() =>
-        service.login({ login: 'ivan', password: 'nope' }, '10.0.0.8'),
-      )).toBe(401);
+      expect(
+        statusOf(() =>
+          service.login({ login: 'ivan', password: 'nope' }, '10.0.0.8'),
+        ),
+      ).toBe(401);
     }
-    expect(statusOf(() =>
-      service.login({ login: 'ivan', password: 'nope' }, '10.0.0.8'),
-    )).toBe(429);
-    expect(statusOf(() =>
-      service.login({ login: 'ivan', password: 'correct-horse' }, '10.0.0.8'),
-    )).toBe(429);
+    expect(
+      statusOf(() =>
+        service.login({ login: 'ivan', password: 'nope' }, '10.0.0.8'),
+      ),
+    ).toBe(429);
+    expect(
+      statusOf(() =>
+        service.login({ login: 'ivan', password: 'correct-horse' }, '10.0.0.8'),
+      ),
+    ).toBe(429);
     expect(
       service.login({ login: 'ivan', password: 'correct-horse' }, '10.0.0.9')
         .login,
