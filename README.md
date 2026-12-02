@@ -11,7 +11,7 @@ Scaffold only: layout, hello/health endpoints, no product features yet.
 | `apps/ios` | Swift + SwiftUI | iOS client — open `apps/ios/ItDepends.xcodeproj` (display name It Depends, Bundle ID `com.itdepends.app`, iOS 17+) |
 | `apps/api` | NestJS + TypeScript | Backend API (Render-ready: `0.0.0.0:$PORT`) |
 | `apps/share` | Next.js | Public share pages (Render) |
-| `apps/admin` | Next.js | Content admin UI (Vercel) |
+| `apps/admin` | Vite + Refine + shadcn | Content admin UI (Vercel) |
 
 JS packages use **pnpm workspaces** (`apps/api`, `apps/share`). iOS is outside the Node workspace.
 
@@ -57,14 +57,14 @@ pnpm build:share
 pnpm start:share
 ```
 
-### Admin (Next.js → Vercel)
+### Admin (Vite + Refine → Vercel)
 
 ```bash
 pnpm dev:admin
 # → http://localhost:3002
 ```
 
-See [`apps/admin/README.md`](apps/admin/README.md).
+See [`apps/admin/README.md`](apps/admin/README.md). Copy `apps/admin/.env.example` to `.env.local`.
 
 ### iOS
 
