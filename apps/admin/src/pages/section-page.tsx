@@ -1,6 +1,15 @@
 import { sections } from "@/sections";
+import { ContentList } from "@/pages/content-list";
+
+const contentResources = ["topics", "dilemmas", "practices"] as const;
 
 export function SectionPage({ name }: { name: string }) {
+  if (contentResources.includes(name as (typeof contentResources)[number])) {
+    return (
+      <ContentList resource={name as (typeof contentResources)[number]} />
+    );
+  }
+
   const section = sections.find((item) => item.name === name);
 
   return (

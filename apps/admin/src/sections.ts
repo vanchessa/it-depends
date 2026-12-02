@@ -16,19 +16,19 @@ export const sections: AdminSection[] = [
     name: "topics",
     path: "/topics",
     label: "Topics",
-    note: "The topics grid will show up here once Nest exposes /admin/topics.",
+    note: "Topics stored in the database.",
   },
   {
     name: "dilemmas",
     path: "/dilemmas",
     label: "Dilemmas",
-    note: "The dilemmas grid will show up here once Nest exposes /admin/dilemmas.",
+    note: "Dilemmas stored in the database.",
   },
   {
     name: "practices",
     path: "/practices",
     label: "Practices",
-    note: "The practices grid will show up here once Nest exposes /admin/practices.",
+    note: "Practices stored in the database.",
   },
   {
     name: "dictionaries",

@@ -31,6 +31,7 @@ async function bootstrap() {
     },
     methods: ['GET', 'POST', 'PUT', 'PATCH', 'DELETE', 'OPTIONS'],
     allowedHeaders: ['Authorization', 'Content-Type'],
+    exposedHeaders: ['x-total-count'],
   });
   const port = Number(process.env.PORT) || 3000;
   await app.listen(port, '0.0.0.0');

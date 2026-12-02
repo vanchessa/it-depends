@@ -11,7 +11,7 @@ export class AppController {
   }
 
   @Get('health')
-  getHealth(): { status: string; databaseConfigured: boolean } {
+  getHealth() {
     return this.appService.getHealth();
   }
 }
