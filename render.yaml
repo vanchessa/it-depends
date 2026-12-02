@@ -31,6 +31,14 @@ projects:
                 sync: false
               - key: SHARE_ORIGIN
                 sync: false
+              - key: ADMIN_LOGIN
+                sync: false
+              - key: ADMIN_PASSWORD
+                sync: false
+              - key: ADMIN_SESSION_SECRET
+                sync: false
+              - key: ADMIN_ORIGINS
+                sync: false
 
           - type: web
             name: it-depends-share-dev
@@ -77,6 +85,14 @@ projects:
               - key: SUPABASE_ANON_KEY
                 sync: false
               - key: SHARE_ORIGIN
+                sync: false
+              - key: ADMIN_LOGIN
+                sync: false
+              - key: ADMIN_PASSWORD
+                sync: false
+              - key: ADMIN_SESSION_SECRET
+                sync: false
+              - key: ADMIN_ORIGINS
                 sync: false
 
           - type: web

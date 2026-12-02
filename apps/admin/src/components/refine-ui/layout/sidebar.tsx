@@ -12,6 +12,7 @@ import {
   Sidebar as ShadcnSidebar,
   SidebarContent as ShadcnSidebarContent,
   SidebarHeader as ShadcnSidebarHeader,
+  SidebarFooter as ShadcnSidebarFooter,
   useSidebar as useShadcnSidebar,
   SidebarTrigger as ShadcnSidebarTrigger,
 } from "@/components/ui/sidebar";
@@ -29,6 +30,8 @@ import {
 import { Button } from "@/components/ui/button";
 import { ChevronRight, ListIcon } from "lucide-react";
 import { cn } from "@/lib/utils";
+
+const ADMIN_VERSION = "0.1.0";
 
 export function Sidebar() {
   const { open } = useShadcnSidebar();
@@ -63,6 +66,7 @@ export function Sidebar() {
           />
         ))}
       </ShadcnSidebarContent>
+      <SidebarVersion />
     </ShadcnSidebar>
   );
 }
@@ -269,6 +273,29 @@ function SidebarHeader() {
         })}
       />
     </ShadcnSidebarHeader>
+  );
+}
+
+function SidebarVersion() {
+  const { open, isMobile } = useShadcnSidebar();
+  const visible = open || isMobile;
+
+  return (
+    <ShadcnSidebarFooter
+      className={cn("border-t border-r border-border", {
+        "px-5": open,
+        "px-1": !open,
+      })}
+    >
+      <p
+        className={cn(
+          "text-xs text-muted-foreground transition-opacity duration-200",
+          visible ? "opacity-100" : "pointer-events-none opacity-0"
+        )}
+      >
+        v{ADMIN_VERSION}
+      </p>
+    </ShadcnSidebarFooter>
   );
 }
 
