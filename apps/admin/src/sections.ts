@@ -15,8 +15,8 @@ export const sections: AdminSection[] = [
   {
     name: "topics",
     path: "/topics",
-    label: "Topics",
-    note: "Topics stored in the database.",
+    label: "Theories",
+    note: "Theories stored in the database. The record is still called a topic.",
   },
   {
     name: "dilemmas",
