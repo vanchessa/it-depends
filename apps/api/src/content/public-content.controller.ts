@@ -38,14 +38,15 @@ export class PublicContentController {
 
   @Delete('dilemmas/day/votes')
   resetDayVote(
-    @Body() body: Record<string, unknown>,
+    @Body() body: Record<string, unknown> | undefined,
     @Query() query: Record<string, unknown>,
   ) {
+    const payload = body ?? {};
     return this.content.resetDayVote({
-      ...body,
-      lang: body.lang ?? query.lang,
-      date: body.date ?? query.date,
-      deviceId: body.deviceId ?? query.deviceId,
+      ...payload,
+      lang: payload.lang ?? query.lang,
+      date: payload.date ?? query.date,
+      deviceId: payload.deviceId ?? query.deviceId,
     });
   }
 

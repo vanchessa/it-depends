@@ -55,7 +55,7 @@ enum Chrome {
         text("Today's choice is cleared. Pick again.", "Вибір дилеми дня скинуто. Можна обрати знову.")
     }
     static var dayResetFailed: String {
-        text("Couldn't reset today's choice. Try again online.", "Не вдалося скинути вибір. Спробую, коли буде мережа.")
+        text("Couldn't reset today's choice. Try again.", "Не вдалося скинути вибір. Спробуй ще раз.")
     }
     static var choiceMade: String {
         text("Choice made. You can't roll back on a project either.", "Вибір зроблено. На проєкті теж не відкотиш.")

@@ -51,6 +51,12 @@ enum ContentAPI {
         guard let url = components?.url else { throw ContentError.unavailable }
         var request = URLRequest(url: url)
         request.httpMethod = "DELETE"
+        request.setValue("application/json", forHTTPHeaderField: "Content-Type")
+        request.httpBody = try JSONEncoder().encode([
+            "deviceId": deviceId,
+            "lang": AppLanguage.code,
+            "date": today(),
+        ])
         let (_, response) = try await URLSession.shared.data(for: request)
         let status = (response as? HTTPURLResponse)?.statusCode ?? 0
         guard (200..<300).contains(status) else { throw ContentError.unavailable }
