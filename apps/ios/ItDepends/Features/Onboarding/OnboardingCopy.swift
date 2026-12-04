@@ -31,6 +31,7 @@ struct OnboardingCopy {
     let topicsTitle: String
     let profileTitle: String
     let resetOnboarding: String
+    let resetDayChoice: String
     let privacyTitle: String
     let privacyBody: String
 
@@ -85,6 +86,7 @@ struct OnboardingCopy {
             topicsTitle: L("Topics"),
             profileTitle: L("Profile"),
             resetOnboarding: L("Reset onboarding"),
+            resetDayChoice: L("Reset today's dilemma choice"),
             privacyTitle: L("Privacy Policy"),
             privacyBody: L("We count which dilemmas get opened and read to the end. No name, email, or Apple and Google data. Dilemma votes power \"How others chose\" and are always stored. You can change analytics consent in Profile.")
         )

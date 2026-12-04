@@ -1,4 +1,12 @@
-import { Body, Controller, Get, Param, Post, Query } from '@nestjs/common';
+import {
+  Body,
+  Controller,
+  Delete,
+  Get,
+  Param,
+  Post,
+  Query,
+} from '@nestjs/common';
 import { PublicContentService } from './public-content.service';
 
 @Controller()
@@ -26,6 +34,19 @@ export class PublicContentController {
     @Query() query: Record<string, unknown>,
   ) {
     return this.content.dilemma(slug, query);
+  }
+
+  @Delete('dilemmas/day/votes')
+  resetDayVote(
+    @Body() body: Record<string, unknown>,
+    @Query() query: Record<string, unknown>,
+  ) {
+    return this.content.resetDayVote({
+      ...body,
+      lang: body.lang ?? query.lang,
+      date: body.date ?? query.date,
+      deviceId: body.deviceId ?? query.deviceId,
+    });
   }
 
   @Post('dilemmas/:slug/votes')

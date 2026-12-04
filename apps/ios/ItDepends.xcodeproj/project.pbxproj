@@ -36,6 +36,47 @@
 		A1000000000000000000002E /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000003E /* Localizable.xcstrings */; };
 		A1000000000000000000002F /* Features/Language/AppLanguage.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000003F /* Features/Language/AppLanguage.swift */; };
 		A1000000000000000000004A /* Features/Language/LanguageSettingsRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000004B /* Features/Language/LanguageSettingsRow.swift */; };
+		B10000000000000000000001 /* Content/ContentModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000001 /* Content/ContentModels.swift */; };
+		B10000000000000000000002 /* Content/ContentAPI.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000002 /* Content/ContentAPI.swift */; };
+		B10000000000000000000003 /* Content/ContentStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000003 /* Content/ContentStore.swift */; };
+		B10000000000000000000004 /* DesignSystem/DocAvatarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000004 /* DesignSystem/DocAvatarView.swift */; };
+		B10000000000000000000005 /* DesignSystem/Buttons/HeaderIconButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000005 /* DesignSystem/Buttons/HeaderIconButton.swift */; };
+		B10000000000000000000006 /* Features/Dilemmas/Chrome.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000006 /* Features/Dilemmas/Chrome.swift */; };
+		B10000000000000000000007 /* Features/Dilemmas/Components/DilemmaOptionCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000007 /* Features/Dilemmas/Components/DilemmaOptionCard.swift */; };
+		B10000000000000000000008 /* Features/Dilemmas/Components/DayDilemmaCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000008 /* Features/Dilemmas/Components/DayDilemmaCard.swift */; };
+		B10000000000000000000009 /* Features/Dilemmas/Components/MoreDilemmaCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000009 /* Features/Dilemmas/Components/MoreDilemmaCard.swift */; };
+		B1000000000000000000000A /* Features/Dilemmas/Components/DilemmaSectionHeader.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2000000000000000000000A /* Features/Dilemmas/Components/DilemmaSectionHeader.swift */; };
+		B1000000000000000000000B /* Features/Dilemmas/Components/VoteSplitBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2000000000000000000000B /* Features/Dilemmas/Components/VoteSplitBar.swift */; };
+		B1000000000000000000000C /* Features/Dilemmas/Components/BehindOptionBlock.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2000000000000000000000C /* Features/Dilemmas/Components/BehindOptionBlock.swift */; };
+		B1000000000000000000000D /* Features/Dilemmas/Components/PracticePitchCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2000000000000000000000D /* Features/Dilemmas/Components/PracticePitchCard.swift */; };
+		B1000000000000000000000E /* Features/Dilemmas/Components/TheoryLinkRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2000000000000000000000E /* Features/Dilemmas/Components/TheoryLinkRow.swift */; };
+		B1000000000000000000000F /* Features/Dilemmas/Components/StoryBlock.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2000000000000000000000F /* Features/Dilemmas/Components/StoryBlock.swift */; };
+		B10000000000000000000010 /* Features/Dilemmas/Components/BackLinkButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000010 /* Features/Dilemmas/Components/BackLinkButton.swift */; };
+		B10000000000000000000011 /* Features/Dilemmas/Components/StatusMessage.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000011 /* Features/Dilemmas/Components/StatusMessage.swift */; };
+		B10000000000000000000012 /* Features/Dilemmas/DilemmaDetailScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000012 /* Features/Dilemmas/DilemmaDetailScreen.swift */; };
+		B10000000000000000000013 /* Features/Dilemmas/DilemmaReviewScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000013 /* Features/Dilemmas/DilemmaReviewScreen.swift */; };
+		B10000000000000000000014 /* Features/Dilemmas/AllDilemmasScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000014 /* Features/Dilemmas/AllDilemmasScreen.swift */; };
+		B10000000000000000000015 /* Features/Dilemmas/SearchScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000015 /* Features/Dilemmas/SearchScreen.swift */; };
+		B10000000000000000000016 /* Features/Theory/TheoryTabScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000016 /* Features/Theory/TheoryTabScreen.swift */; };
+		B10000000000000000000017 /* Features/Theory/Components/TopicCategoryCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000017 /* Features/Theory/Components/TopicCategoryCard.swift */; };
+		B10000000000000000000018 /* Features/Theory/TopicScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000018 /* Features/Theory/TopicScreen.swift */; };
+		B10000000000000000000019 /* Features/Practice/PracticeTabScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000019 /* Features/Practice/PracticeTabScreen.swift */; };
+		B1000000000000000000001A /* Features/Dilemmas/Components/ReviewChoiceFocus.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2000000000000000000001A /* Features/Dilemmas/Components/ReviewChoiceFocus.swift */; };
+		B1000000000000000000001B /* Features/Dilemmas/Components/ReviewSection.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2000000000000000000001B /* Features/Dilemmas/Components/ReviewSection.swift */; };
+		B1000000000000000000001C /* Features/Dilemmas/Components/ReviewDocNote.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2000000000000000000001C /* Features/Dilemmas/Components/ReviewDocNote.swift */; };
+		B1000000000000000000001D /* Features/Dilemmas/Components/ReviewFootnote.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2000000000000000000001D /* Features/Dilemmas/Components/ReviewFootnote.swift */; };
+		B1000000000000000000001E /* Features/Dilemmas/Components/OtherOptionRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2000000000000000000001E /* Features/Dilemmas/Components/OtherOptionRow.swift */; };
+		B1000000000000000000001F /* Features/Dilemmas/Components/StoryDisclosureRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2000000000000000000001F /* Features/Dilemmas/Components/StoryDisclosureRow.swift */; };
+		B10000000000000000000020 /* Features/Dilemmas/Components/TextActionRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000020 /* Features/Dilemmas/Components/TextActionRow.swift */; };
+		B10000000000000000000021 /* DesignSystem/FlowRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000021 /* DesignSystem/FlowRow.swift */; };
+		B10000000000000000000022 /* Features/Dilemmas/Components/ReviewChip.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000022 /* Features/Dilemmas/Components/ReviewChip.swift */; };
+		B10000000000000000000023 /* Features/Dilemmas/Components/DependsOptionRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000023 /* Features/Dilemmas/Components/DependsOptionRow.swift */; };
+		B10000000000000000000024 /* Features/Dilemmas/Components/ReviewLinkRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000024 /* Features/Dilemmas/Components/ReviewLinkRow.swift */; };
+		B10000000000000000000025 /* Features/Dilemmas/Components/NextDilemmaCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000025 /* Features/Dilemmas/Components/NextDilemmaCard.swift */; };
+		B10000000000000000000026 /* Features/Dilemmas/Components/ReviewToolbar.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000026 /* Features/Dilemmas/Components/ReviewToolbar.swift */; };
+		B10000000000000000000027 /* Features/Dilemmas/Components/DilemmaReviewLayout.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000027 /* Features/Dilemmas/Components/DilemmaReviewLayout.swift */; };
+		B10000000000000000000028 /* Features/Dilemmas/StoryReaderScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000028 /* Features/Dilemmas/StoryReaderScreen.swift */; };
+		B10000000000000000000029 /* Features/Dilemmas/PracticeReaderScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000029 /* Features/Dilemmas/PracticeReaderScreen.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -62,13 +103,54 @@
 		A10000000000000000000037 /* Features/Onboarding/ConsentOnboardingScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Onboarding/ConsentOnboardingScreen.swift; sourceTree = "<group>"; };
 		A10000000000000000000038 /* Features/Onboarding/PrivacyPolicyView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Onboarding/PrivacyPolicyView.swift; sourceTree = "<group>"; };
 		A10000000000000000000039 /* Features/Onboarding/OnboardingFlow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Onboarding/OnboardingFlow.swift; sourceTree = "<group>"; };
-		A1000000000000000000003A /* Features/Main/DilemmasScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Main/DilemmasScreen.swift; sourceTree = "<group>"; };
+		A1000000000000000000003A /* Features/Dilemmas/DilemmasScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Dilemmas/DilemmasScreen.swift; sourceTree = "<group>"; };
 		A1000000000000000000003B /* Features/Main/AppShell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Main/AppShell.swift; sourceTree = "<group>"; };
 		A1000000000000000000003C /* Features/Main/ProfileScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Main/ProfileScreen.swift; sourceTree = "<group>"; };
 		A1000000000000000000003D /* Features/Main/Components/ResetOnboardingButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Main/Components/ResetOnboardingButton.swift; sourceTree = "<group>"; };
 		A1000000000000000000003E /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
 		A1000000000000000000003F /* Features/Language/AppLanguage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Language/AppLanguage.swift; sourceTree = "<group>"; };
 		A1000000000000000000004B /* Features/Language/LanguageSettingsRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Language/LanguageSettingsRow.swift; sourceTree = "<group>"; };
+		B20000000000000000000001 /* Content/ContentModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Content/ContentModels.swift; sourceTree = "<group>"; };
+		B20000000000000000000002 /* Content/ContentAPI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Content/ContentAPI.swift; sourceTree = "<group>"; };
+		B20000000000000000000003 /* Content/ContentStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Content/ContentStore.swift; sourceTree = "<group>"; };
+		B20000000000000000000004 /* DesignSystem/DocAvatarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesignSystem/DocAvatarView.swift; sourceTree = "<group>"; };
+		B20000000000000000000005 /* DesignSystem/Buttons/HeaderIconButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesignSystem/Buttons/HeaderIconButton.swift; sourceTree = "<group>"; };
+		B20000000000000000000006 /* Features/Dilemmas/Chrome.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Dilemmas/Chrome.swift; sourceTree = "<group>"; };
+		B20000000000000000000007 /* Features/Dilemmas/Components/DilemmaOptionCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Dilemmas/Components/DilemmaOptionCard.swift; sourceTree = "<group>"; };
+		B20000000000000000000008 /* Features/Dilemmas/Components/DayDilemmaCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Dilemmas/Components/DayDilemmaCard.swift; sourceTree = "<group>"; };
+		B20000000000000000000009 /* Features/Dilemmas/Components/MoreDilemmaCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Dilemmas/Components/MoreDilemmaCard.swift; sourceTree = "<group>"; };
+		B2000000000000000000000A /* Features/Dilemmas/Components/DilemmaSectionHeader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Dilemmas/Components/DilemmaSectionHeader.swift; sourceTree = "<group>"; };
+		B2000000000000000000000B /* Features/Dilemmas/Components/VoteSplitBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Dilemmas/Components/VoteSplitBar.swift; sourceTree = "<group>"; };
+		B2000000000000000000000C /* Features/Dilemmas/Components/BehindOptionBlock.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Dilemmas/Components/BehindOptionBlock.swift; sourceTree = "<group>"; };
+		B2000000000000000000000D /* Features/Dilemmas/Components/PracticePitchCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Dilemmas/Components/PracticePitchCard.swift; sourceTree = "<group>"; };
+		B2000000000000000000000E /* Features/Dilemmas/Components/TheoryLinkRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Dilemmas/Components/TheoryLinkRow.swift; sourceTree = "<group>"; };
+		B2000000000000000000000F /* Features/Dilemmas/Components/StoryBlock.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Dilemmas/Components/StoryBlock.swift; sourceTree = "<group>"; };
+		B20000000000000000000010 /* Features/Dilemmas/Components/BackLinkButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Dilemmas/Components/BackLinkButton.swift; sourceTree = "<group>"; };
+		B20000000000000000000011 /* Features/Dilemmas/Components/StatusMessage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Dilemmas/Components/StatusMessage.swift; sourceTree = "<group>"; };
+		B20000000000000000000012 /* Features/Dilemmas/DilemmaDetailScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Dilemmas/DilemmaDetailScreen.swift; sourceTree = "<group>"; };
+		B20000000000000000000013 /* Features/Dilemmas/DilemmaReviewScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Dilemmas/DilemmaReviewScreen.swift; sourceTree = "<group>"; };
+		B20000000000000000000014 /* Features/Dilemmas/AllDilemmasScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Dilemmas/AllDilemmasScreen.swift; sourceTree = "<group>"; };
+		B20000000000000000000015 /* Features/Dilemmas/SearchScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Dilemmas/SearchScreen.swift; sourceTree = "<group>"; };
+		B20000000000000000000016 /* Features/Theory/TheoryTabScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Theory/TheoryTabScreen.swift; sourceTree = "<group>"; };
+		B20000000000000000000017 /* Features/Theory/Components/TopicCategoryCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Theory/Components/TopicCategoryCard.swift; sourceTree = "<group>"; };
+		B20000000000000000000018 /* Features/Theory/TopicScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Theory/TopicScreen.swift; sourceTree = "<group>"; };
+		B20000000000000000000019 /* Features/Practice/PracticeTabScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Practice/PracticeTabScreen.swift; sourceTree = "<group>"; };
+		B2000000000000000000001A /* Features/Dilemmas/Components/ReviewChoiceFocus.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Dilemmas/Components/ReviewChoiceFocus.swift; sourceTree = "<group>"; };
+		B2000000000000000000001B /* Features/Dilemmas/Components/ReviewSection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Dilemmas/Components/ReviewSection.swift; sourceTree = "<group>"; };
+		B2000000000000000000001C /* Features/Dilemmas/Components/ReviewDocNote.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Dilemmas/Components/ReviewDocNote.swift; sourceTree = "<group>"; };
+		B2000000000000000000001D /* Features/Dilemmas/Components/ReviewFootnote.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Dilemmas/Components/ReviewFootnote.swift; sourceTree = "<group>"; };
+		B2000000000000000000001E /* Features/Dilemmas/Components/OtherOptionRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Dilemmas/Components/OtherOptionRow.swift; sourceTree = "<group>"; };
+		B2000000000000000000001F /* Features/Dilemmas/Components/StoryDisclosureRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Dilemmas/Components/StoryDisclosureRow.swift; sourceTree = "<group>"; };
+		B20000000000000000000020 /* Features/Dilemmas/Components/TextActionRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Dilemmas/Components/TextActionRow.swift; sourceTree = "<group>"; };
+		B20000000000000000000021 /* DesignSystem/FlowRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesignSystem/FlowRow.swift; sourceTree = "<group>"; };
+		B20000000000000000000022 /* Features/Dilemmas/Components/ReviewChip.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Dilemmas/Components/ReviewChip.swift; sourceTree = "<group>"; };
+		B20000000000000000000023 /* Features/Dilemmas/Components/DependsOptionRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Dilemmas/Components/DependsOptionRow.swift; sourceTree = "<group>"; };
+		B20000000000000000000024 /* Features/Dilemmas/Components/ReviewLinkRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Dilemmas/Components/ReviewLinkRow.swift; sourceTree = "<group>"; };
+		B20000000000000000000025 /* Features/Dilemmas/Components/NextDilemmaCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Dilemmas/Components/NextDilemmaCard.swift; sourceTree = "<group>"; };
+		B20000000000000000000026 /* Features/Dilemmas/Components/ReviewToolbar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Dilemmas/Components/ReviewToolbar.swift; sourceTree = "<group>"; };
+		B20000000000000000000027 /* Features/Dilemmas/Components/DilemmaReviewLayout.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Dilemmas/Components/DilemmaReviewLayout.swift; sourceTree = "<group>"; };
+		B20000000000000000000028 /* Features/Dilemmas/StoryReaderScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Dilemmas/StoryReaderScreen.swift; sourceTree = "<group>"; };
+		B20000000000000000000029 /* Features/Dilemmas/PracticeReaderScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Dilemmas/PracticeReaderScreen.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -121,6 +203,47 @@
 				A1000000000000000000003F /* Features/Language/AppLanguage.swift */,
 				A1000000000000000000004B /* Features/Language/LanguageSettingsRow.swift */,
 				A1000000000000000000003E /* Localizable.xcstrings */,
+				B20000000000000000000001 /* Content/ContentModels.swift */,
+				B20000000000000000000002 /* Content/ContentAPI.swift */,
+				B20000000000000000000003 /* Content/ContentStore.swift */,
+				B20000000000000000000004 /* DesignSystem/DocAvatarView.swift */,
+				B20000000000000000000005 /* DesignSystem/Buttons/HeaderIconButton.swift */,
+				B20000000000000000000006 /* Features/Dilemmas/Chrome.swift */,
+				B20000000000000000000007 /* Features/Dilemmas/Components/DilemmaOptionCard.swift */,
+				B20000000000000000000008 /* Features/Dilemmas/Components/DayDilemmaCard.swift */,
+				B20000000000000000000009 /* Features/Dilemmas/Components/MoreDilemmaCard.swift */,
+				B2000000000000000000000A /* Features/Dilemmas/Components/DilemmaSectionHeader.swift */,
+				B2000000000000000000000B /* Features/Dilemmas/Components/VoteSplitBar.swift */,
+				B2000000000000000000000C /* Features/Dilemmas/Components/BehindOptionBlock.swift */,
+				B2000000000000000000000D /* Features/Dilemmas/Components/PracticePitchCard.swift */,
+				B2000000000000000000000E /* Features/Dilemmas/Components/TheoryLinkRow.swift */,
+				B2000000000000000000000F /* Features/Dilemmas/Components/StoryBlock.swift */,
+				B20000000000000000000010 /* Features/Dilemmas/Components/BackLinkButton.swift */,
+				B20000000000000000000011 /* Features/Dilemmas/Components/StatusMessage.swift */,
+				B20000000000000000000012 /* Features/Dilemmas/DilemmaDetailScreen.swift */,
+				B20000000000000000000013 /* Features/Dilemmas/DilemmaReviewScreen.swift */,
+				B20000000000000000000014 /* Features/Dilemmas/AllDilemmasScreen.swift */,
+				B20000000000000000000015 /* Features/Dilemmas/SearchScreen.swift */,
+				B20000000000000000000016 /* Features/Theory/TheoryTabScreen.swift */,
+				B20000000000000000000017 /* Features/Theory/Components/TopicCategoryCard.swift */,
+				B20000000000000000000018 /* Features/Theory/TopicScreen.swift */,
+				B20000000000000000000019 /* Features/Practice/PracticeTabScreen.swift */,
+				B2000000000000000000001A /* Features/Dilemmas/Components/ReviewChoiceFocus.swift */,
+				B2000000000000000000001B /* Features/Dilemmas/Components/ReviewSection.swift */,
+				B2000000000000000000001C /* Features/Dilemmas/Components/ReviewDocNote.swift */,
+				B2000000000000000000001D /* Features/Dilemmas/Components/ReviewFootnote.swift */,
+				B2000000000000000000001E /* Features/Dilemmas/Components/OtherOptionRow.swift */,
+				B2000000000000000000001F /* Features/Dilemmas/Components/StoryDisclosureRow.swift */,
+				B20000000000000000000020 /* Features/Dilemmas/Components/TextActionRow.swift */,
+				B20000000000000000000021 /* DesignSystem/FlowRow.swift */,
+				B20000000000000000000022 /* Features/Dilemmas/Components/ReviewChip.swift */,
+				B20000000000000000000023 /* Features/Dilemmas/Components/DependsOptionRow.swift */,
+				B20000000000000000000024 /* Features/Dilemmas/Components/ReviewLinkRow.swift */,
+				B20000000000000000000025 /* Features/Dilemmas/Components/NextDilemmaCard.swift */,
+				B20000000000000000000026 /* Features/Dilemmas/Components/ReviewToolbar.swift */,
+				B20000000000000000000027 /* Features/Dilemmas/Components/DilemmaReviewLayout.swift */,
+				B20000000000000000000028 /* Features/Dilemmas/StoryReaderScreen.swift */,
+				B20000000000000000000029 /* Features/Dilemmas/PracticeReaderScreen.swift */,
 				A10000000000000000000013 /* Assets.xcassets */,
 			);
 			path = ItDepends;
@@ -232,6 +355,47 @@
 				A1000000000000000000002D /* Features/Main/Components/ResetOnboardingButton.swift in Sources */,
 				A1000000000000000000002F /* Features/Language/AppLanguage.swift in Sources */,
 				A1000000000000000000004A /* Features/Language/LanguageSettingsRow.swift in Sources */,
+				B1000000000000000000001A /* Features/Dilemmas/Components/ReviewChoiceFocus.swift in Sources */,
+				B1000000000000000000001B /* Features/Dilemmas/Components/ReviewSection.swift in Sources */,
+				B1000000000000000000001C /* Features/Dilemmas/Components/ReviewDocNote.swift in Sources */,
+				B1000000000000000000001D /* Features/Dilemmas/Components/ReviewFootnote.swift in Sources */,
+				B1000000000000000000001E /* Features/Dilemmas/Components/OtherOptionRow.swift in Sources */,
+				B1000000000000000000001F /* Features/Dilemmas/Components/StoryDisclosureRow.swift in Sources */,
+				B10000000000000000000020 /* Features/Dilemmas/Components/TextActionRow.swift in Sources */,
+				B10000000000000000000021 /* DesignSystem/FlowRow.swift in Sources */,
+				B10000000000000000000022 /* Features/Dilemmas/Components/ReviewChip.swift in Sources */,
+				B10000000000000000000023 /* Features/Dilemmas/Components/DependsOptionRow.swift in Sources */,
+				B10000000000000000000024 /* Features/Dilemmas/Components/ReviewLinkRow.swift in Sources */,
+				B10000000000000000000025 /* Features/Dilemmas/Components/NextDilemmaCard.swift in Sources */,
+				B10000000000000000000026 /* Features/Dilemmas/Components/ReviewToolbar.swift in Sources */,
+				B10000000000000000000027 /* Features/Dilemmas/Components/DilemmaReviewLayout.swift in Sources */,
+				B10000000000000000000028 /* Features/Dilemmas/StoryReaderScreen.swift in Sources */,
+				B10000000000000000000029 /* Features/Dilemmas/PracticeReaderScreen.swift in Sources */,
+				B10000000000000000000001 /* Content/ContentModels.swift in Sources */,
+				B10000000000000000000002 /* Content/ContentAPI.swift in Sources */,
+				B10000000000000000000003 /* Content/ContentStore.swift in Sources */,
+				B10000000000000000000004 /* DesignSystem/DocAvatarView.swift in Sources */,
+				B10000000000000000000005 /* DesignSystem/Buttons/HeaderIconButton.swift in Sources */,
+				B10000000000000000000006 /* Features/Dilemmas/Chrome.swift in Sources */,
+				B10000000000000000000007 /* Features/Dilemmas/Components/DilemmaOptionCard.swift in Sources */,
+				B10000000000000000000008 /* Features/Dilemmas/Components/DayDilemmaCard.swift in Sources */,
+				B10000000000000000000009 /* Features/Dilemmas/Components/MoreDilemmaCard.swift in Sources */,
+				B1000000000000000000000A /* Features/Dilemmas/Components/DilemmaSectionHeader.swift in Sources */,
+				B1000000000000000000000B /* Features/Dilemmas/Components/VoteSplitBar.swift in Sources */,
+				B1000000000000000000000C /* Features/Dilemmas/Components/BehindOptionBlock.swift in Sources */,
+				B1000000000000000000000D /* Features/Dilemmas/Components/PracticePitchCard.swift in Sources */,
+				B1000000000000000000000E /* Features/Dilemmas/Components/TheoryLinkRow.swift in Sources */,
+				B1000000000000000000000F /* Features/Dilemmas/Components/StoryBlock.swift in Sources */,
+				B10000000000000000000010 /* Features/Dilemmas/Components/BackLinkButton.swift in Sources */,
+				B10000000000000000000011 /* Features/Dilemmas/Components/StatusMessage.swift in Sources */,
+				B10000000000000000000012 /* Features/Dilemmas/DilemmaDetailScreen.swift in Sources */,
+				B10000000000000000000013 /* Features/Dilemmas/DilemmaReviewScreen.swift in Sources */,
+				B10000000000000000000014 /* Features/Dilemmas/AllDilemmasScreen.swift in Sources */,
+				B10000000000000000000015 /* Features/Dilemmas/SearchScreen.swift in Sources */,
+				B10000000000000000000016 /* Features/Theory/TheoryTabScreen.swift in Sources */,
+				B10000000000000000000017 /* Features/Theory/Components/TopicCategoryCard.swift in Sources */,
+				B10000000000000000000018 /* Features/Theory/TopicScreen.swift in Sources */,
+				B10000000000000000000019 /* Features/Practice/PracticeTabScreen.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

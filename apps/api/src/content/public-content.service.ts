@@ -29,6 +29,7 @@ type DilemmaRow = {
   context_hint: string | null;
   story: unknown;
   practice_pitch: string | null;
+  practice_title: string | null;
   bridge_text: string | null;
   topic_id: string | null;
   topic_slug: string | null;
@@ -128,6 +129,29 @@ export class PublicContentService {
     }
 
     return this.dilemmaById(found.id, localeOf(body.lang), deviceId);
+  }
+
+  async resetDayVote(body: Record<string, unknown>) {
+    const deviceId = requiredUuid(body.deviceId);
+    const id = await this.dayId(body.date, true);
+    if (!id) {
+      throw new NotFoundException('Record not found.');
+    }
+    await this.rows(
+      `with removed as (
+         delete from dilemma_votes
+         where dilemma_id = $1 and device_id = $2
+         returning option_id
+       )
+       update dilemma_vote_counts as counts
+       set
+         a = greatest(counts.a - case when removed.option_id = 'a' then 1 else 0 end, 0),
+         b = greatest(counts.b - case when removed.option_id = 'b' then 1 else 0 end, 0)
+       from removed
+       where counts.dilemma_id = $1`,
+      [id, deviceId],
+    );
+    return this.dilemmaById(id, localeOf(body.lang), deviceId);
   }
 
   async topic(idOrSlug: string, query: Record<string, unknown>) {
@@ -368,6 +392,7 @@ function reviewOf(row: DilemmaRow, options: OptionRow[], voted: 'a' | 'b') {
     contextHint: row.context_hint,
     story: row.story,
     practicePitch: row.practice_pitch,
+    practiceTitle: row.practice_title,
     bridgeText: row.bridge_text,
   };
 }
@@ -484,6 +509,7 @@ const detailSql = `
          coalesce(requested.context_hint, fallback.context_hint) as context_hint,
          coalesce(requested.story, fallback.story) as story,
          coalesce(requested.practice_pitch, fallback.practice_pitch) as practice_pitch,
+         coalesce(practice_requested.title, practice_fallback.title) as practice_title,
          coalesce(requested.bridge_text, fallback.bridge_text) as bridge_text,
          t.id as topic_id, t.slug as topic_slug,
          coalesce(topic_requested.title, topic_fallback.title) as topic_title,
@@ -507,6 +533,11 @@ const detailSql = `
    and category_text.locale = case when requested.title is null then 'en'::app_locale else $2::app_locale end
   left join dilemma_votes vote
     on vote.dilemma_id = d.id and vote.device_id = $3
+  left join practices practice on practice.id = d.recommended_practice_id
+  left join practice_translations practice_requested
+    on practice_requested.practice_id = practice.id and practice_requested.locale = $2
+  left join practice_translations practice_fallback
+    on practice_fallback.practice_id = practice.id and practice_fallback.locale = 'en'
   where d.id = $1
 `;
 

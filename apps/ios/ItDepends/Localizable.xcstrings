@@ -518,6 +518,23 @@
         }
       }
     },
+    "Reset today's dilemma choice" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reset today's dilemma choice"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Скинути вибір дилеми дня"
+          }
+        }
+      }
+    },
     "Reset onboarding" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -626,13 +643,13 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Topics"
+            "value" : "Theory"
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Топіки"
+            "value" : "Теорія"
           }
         }
       }

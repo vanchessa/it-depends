@@ -7,6 +7,8 @@ struct ProfileScreen: View {
     #if DEBUG
     var resetTitle: String = ""
     var onResetOnboarding: () -> Void = {}
+    var resetDayTitle: String = ""
+    var onResetDayChoice: () -> Void = {}
     #endif
 
     var body: some View {
@@ -29,19 +31,34 @@ struct ProfileScreen: View {
     @ViewBuilder
     private var resetSection: some View {
         #if DEBUG
-        ResetOnboardingButton(title: resetTitle, action: onResetOnboarding)
+        VStack(alignment: .leading, spacing: 4) {
+            ResetOnboardingButton(title: resetTitle, action: onResetOnboarding)
+            ResetOnboardingButton(title: resetDayTitle, action: onResetDayChoice)
+        }
         #endif
     }
 }
 
 #if DEBUG
 #Preview("Light") {
-    ProfileScreen(title: String(localized: "Profile"), resetTitle: String(localized: "Reset onboarding"), onResetOnboarding: {})
+    ProfileScreen(
+        title: String(localized: "Profile"),
+        resetTitle: String(localized: "Reset onboarding"),
+        onResetOnboarding: {},
+        resetDayTitle: String(localized: "Reset today's dilemma choice"),
+        onResetDayChoice: {}
+    )
         .preferredColorScheme(.light)
 }
 
 #Preview("Dark") {
-    ProfileScreen(title: String(localized: "Profile"), resetTitle: String(localized: "Reset onboarding"), onResetOnboarding: {})
+    ProfileScreen(
+        title: String(localized: "Profile"),
+        resetTitle: String(localized: "Reset onboarding"),
+        onResetOnboarding: {},
+        resetDayTitle: String(localized: "Reset today's dilemma choice"),
+        onResetDayChoice: {}
+    )
         .preferredColorScheme(.dark)
 }
 #endif
